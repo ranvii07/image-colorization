@@ -1,0 +1,6 @@
+dataset/
+__pycache__/
+*.pth
+*.zip
+# published paper, course handout and drafts: kept local
+*.pdf
